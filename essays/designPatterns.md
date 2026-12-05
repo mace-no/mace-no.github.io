@@ -28,7 +28,7 @@ The observer pattern is a behavioral design pattern where a 'subject' has a list
 
 The composition pattern involves creating and combining smaller components to build something more complex. In RMA, I used this approach to implement our map page. I created CampusMap which is made up of MapItem and MapSidebar, each made up of their own components.
 
-<img width="75%" height="auto" style="display:block; margin-left: auto; margin-right: auto;" src="../img/CampusMap.png">
+<img width="75%" height="auto" class="rounded" style="display:block; margin-left: auto; margin-right: auto;" src="../img/CampusMap.png">
 
 ### Getting serious
 
