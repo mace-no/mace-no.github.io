@@ -33,3 +33,7 @@ The composition pattern involves creating and combining smaller components to bu
 ### Getting serious
 
 This just makes things harder you say? Well, you may be right at first, but as applications grow and team collaboration becomes more important, the use of design patterns becomes clear. They provide a common ground for developers to understand and approach problems. How useful would it be if you could solve a problem the same way many others have time and time again?
+
+#### AI Acknowledgment 
+
+I used ChatGPT to check if the patterns I saw in my code were accurate.
