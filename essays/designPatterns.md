@@ -28,6 +28,8 @@ The observer pattern is a behavioral design pattern where a 'subject' has a list
 
 The composition pattern involves creating and combining smaller components to build something more complex. In RMA, I used this approach to implement our map page. I created CampusMap which is made up of MapItem and MapSidebar, each made up of their own components.
 
+<img width="75%" height="auto" style="display:block; margin-left: auto; margin-right: auto;" src="../img/CampusMap.png">
+
 ### Getting serious
 
 This just makes things harder you say? Well, you may be right at first, but as applications grow and team collaboration becomes more important, the use of design patterns becomes clear. They provide a common ground for developers to understand and approach problems. How useful would it be if you could solve a problem the same way many others have time and time again?
