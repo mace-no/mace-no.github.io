@@ -11,7 +11,7 @@ labels:
   - Project Management
 ---
 
-<img width=33% class="rounded float-start pe-4" src="/img/RMA_landing.png">
+<img width="33%" class="rounded float-start pe-4" src="/img/RMA_landing.png">
 
 # What is that?
 
