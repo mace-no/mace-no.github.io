@@ -16,31 +16,31 @@ labels:
 
 When it comes to AI and education, I believe that the two need to work hand in hand. Students obviously shouldn't rely on it completely because they lose all critical thinking skills. However, that doesn't mean they should disregard it, as it is quickly advancing in power and use. Almost synonymous with AI, I think most people would think of coding and related to that, Software Engineering. AI is incredibly useful, almost too useful, when it comes to coding. It can write, review, and test code.
 
-During my semester in ICS 314, I used (ranked in order), ChatGPT, Claude, and Copilot. In the beginning, I started with ChatGPT, asking it if there were existing tools that fit my needs. For example, an array method or a React component that had a specific functionality. As the work became more complex and files became bigger, I began to use Claude to review my code and find bugs. Finally, during the final project I used Copilot to inspect the entire project to point out changes made by other team members.
+During my semester in ICS 314, I used (ranked in order), ChatGPT, Claude, and Copilot. In the beginning, I started with ChatGPT, asking it if there were existing tools that fit my needs. For example, an array method or a React component that had a specific functionality. As the work became more complex and files became bigger, I began to use Claude to review my code and find bugs. Finally, during the final project, I used Copilot to inspect the entire project to point out changes made by other team members.
 
 # Personal Experience with AI:
 
 ### 1. Experience quizzes
 
-For experience quizzes I would try my best to complete the experience quizzes without using AI. If I happened to not finish them in time and entered the DNF time, I used ChatGPT as a sort of advanced Google search. 
+For experience quizzes, I would try my best to complete the experience quizzes without using AI. If I happened to not finish them in time and entered the DNF time, I used ChatGPT as a sort of advanced Google search. 
 
-For example, I would say "what bootstrap class name centers items?" Asking ChatGPT usually would provide and answer and an example. Doing this would allow me to quickly find a solution and continue working.
+For example, I would say, "What Bootstrap class name centers items?" Asking ChatGPT usually would provide an answer and an example. Doing this would allow me to quickly find a solution and continue working.
 
 ### 2/3. Quizzes & practice quizzes 
 
-I did not use ChatGPT or any other AI during both quizzes and practice quizzes. Mainly because I believed it wasn't allowed in class, but also because I wanted to use the time to actually challenge myself. While AI is definitely useful it is also useful to see whether or not I still have my problem solving skills.
+I did not use ChatGPT or any other AI during both quizzes and practice quizzes. Mainly because I believed it wasn't allowed in class, but also because I wanted to use the time to actually challenge myself. While AI is definitely useful, it is also useful to see whether or not I still have my problem-solving skills.
 
 ### 4. Essays
 
-I used ChatGPT for most of my Essays. The usual work flow would be me creating a rough draft of what I wanted to say, then rereading and rewriting what I could. Then finally asking ChatGPT, "can you check the flow of my writing", and using the results to better word specific sentences. 
+I used ChatGPT for most of my Essays. The usual workflow would be me creating a rough draft of what I wanted to say, then rereading and rewriting what I could. Then finally asking ChatGPT, "Can you check the flow of my writing?" and using the results to better word specific sentences. 
 
 ### 5. Final project
 
-I relied a lot on AI during the final project. As I had to work in a team setting, AI proved useful in explaining what changes were made by team members. For example, our globals.css file became over 3000 lines long. I would upload the CSS and another file and ask Claude to, "Look through both files and check the styling". As our project expanded and changes were happening rapidly, it would be very difficult for each member to explain everything they changed/added and what every single line did. 
+I relied a lot on AI during the final project. As I had to work in a team setting, AI proved useful in explaining what changes were made by team members. For example, our globals.css file became over 3000 lines long. I would upload the CSS and another file and ask Claude, "Look through both files and check the styling". As our project expanded and changes were happening rapidly, it would be very difficult for each member to explain everything they changed/added and what every single line did. 
 
 ### 6. Learning a concept/tutorial
 
-Learning a new concept with AI was super useful. As I could ask it to explain it over and over again. "Explain it to me in super simple terms". Then I would use that as an introduction before diving into the modules. One of the most recent concepts I had to learn was implementing a map feature on my team's website. I actually learned about the map through ChatGPT, "How can I implement a map on my next.js website".
+Learning a new concept with AI was super useful. I could ask it to explain it over and over again. "Explain it to me in super simple terms". Then I would use that as an introduction before diving into the modules. One of the most recent concepts I had to learn was implementing a map feature on my team's website. I actually learned about the map through ChatGPT: "How can I implement a map on my Next.js website?"
 
 ### 7. Answering a question in class or in Discord
 
@@ -56,19 +56,19 @@ Most of the time I didn't explicitly ask for a coding example. Whenever I would 
 
 ### 10. Explaining code
 
-"What does this do?" and "why is this needed?" those were probably the most repeated questions AI heard from me. Especially during the final project since we started from a template and most of the code was already written for us. 
+"What does this do?" and "Why is this needed?" were probably the most repeated questions AI heard from me. Especially during the final project since we started from a template and most of the code was already written for us. 
 
 ### 11. Writing code
 
-I used Copilot to write repetitive code. During the final project, I reused one of my teammate's styling for the Sign In page. I prompted Copilot, "Copy the styling from the sign-in page and apply it to the add and edit review forms". This was very useful as it was a relatively simple but time consuming task.
+I used Copilot to write repetitive code. During the final project, I reused one of my teammate's styling for the Sign In page for my own pages. I prompted Copilot, "Copy the styling from the sign-in page and apply it to the add and edit review forms". This was very useful as it was a relatively simple but time-consuming task.
 
 ### 12. Documenting code
 
-As bad a coding practice as it is, I didn't write any comments, nor did I outright ask an AI to write any comments. Comments would usually be generated automatically and I would just read them. 
+As bad a coding practice as it is, I didn't write any comments, nor did I outright ask an AI to write any comments. Comments would usually be generated automatically, and I would just read them. 
 
 ### 13. Quality assurance
 
-For errors in the code, I would simply copy and paste the error as a prompt. As the globals.css file became larger and larger, I asked AI to "check the styling and find any bugs". This was incredibley helpful as I would've never finished if I had to sift through the css file by myself.
+For errors in the code, I would simply copy and paste the error as a prompt. As the globals.css file grew, I asked AI to "check the styling and find any bugs". This was incredibly helpful, as I would've never finished if I had to sift through the CSS file by myself.
 
 ### 14. Other uses in ICS 314 not listed
 
@@ -84,22 +84,22 @@ I believe that AI has the most applications in areas where there is a clear and 
 
 # Challenges and Opportunities
 
-The biggest limitation of general AI models is that they make mistakes. Very often during the final project, I would add an AI suggestion and the actual site would have many visual bugs and look nothing like the AI said it would. Another limitation is models that can actually work with your project and look at multiple files usually require a subscription. So the basic versions of ChatGPT and Claude only know what you show it.
+The biggest limitation of general AI models is that they make mistakes. Very often during the final project, I would add an AI suggestion and the actual site would have many visual bugs and look nothing like the AI said it would. Another limitation is that models that can actually work with your project and look at multiple files usually require a subscription. So the basic versions of ChatGPT and Claude only know what you show them.
 
 # Comparative Analysis
 
-Between traditional teaching and AI approaches, I believe the biggest difference lies in individual help. With AI, every student can get personalized responses and don't have to fear asking questions. AI doesn't judge you nor does it get angry or annoyed that you're asking so much questions.
+Between traditional teaching and AI approaches, I believe the biggest difference lies in individual help. With AI, every student can get personalized responses and doesn't have to fear asking questions. AI doesn't judge you, nor does it get angry or annoyed that you're asking so many questions.
 
-Of course AI doesn't know what you should actually be learning in a class, unlike a real Instructor/Professor. For some students they might be more engaged and remember more information if a real person is the one teaching it. While an AI might be better for actual knowledge as they have access to much more information than a human brain can handle.
+Of course, AI doesn't know what you should actually be learning in a class, unlike a real Instructor/Professor. For some students, they might be more engaged and remember more information if a real person is the one teaching it. An AI might be better for actual knowledge as it has access to much more information than a human brain can handle.
 
 # Future Considerations
 
-I think that AI has a significant role in the education of software engineering. I think the biggest challenge would be confirming whether or not a student actually understands the material and code being written. I think that in the future AI will have a bigger role and Instuctors will begin to embrace it, teaching students how to better utilize it and be more description with their prompts.
+I think that AI has a significant role in the education of software engineering. I think the biggest challenge would be confirming whether or not a student actually understands the material and code being written. I think that in the future AI will have a bigger role and instructors will begin to embrace it, teaching students how to better utilize it and be more descriptive with their prompts.
 
 
 # Conclusion
 
-As I progressed through this course, I realized that AI has advanced far beyond what I knew. At the start, I only really knew of ChatGPT. I saw the true power of AI when I discovered agents in VS Code, where AI was able to edit multiple files at once, with a decent result. There are more students and developers out there who have been at the forefront of AI development, who pay for more advanced models, and are more experienced in actually using it to produce projects. I think future courses will have to shift to a more AI-focused curriculum. 
+As I progressed through this course, I realized that AI has advanced far beyond what I knew. At the start, I only really knew of ChatGPT. However, I saw the true power of current AI when I discovered agents in VS Code, where it was able to see my project and edit multiple files at once, with a decent result. I realize now that there are more students and developers out there who have been at the forefront of AI development, who pay for more advanced models, and who are more experienced in actually using it to create projects. I think future courses will have to shift to a more AI-focused curriculum.
 
 #### AI Acknowledgment 
 
