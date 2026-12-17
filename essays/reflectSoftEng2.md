@@ -11,6 +11,9 @@ labels:
   - Concepts 
 ---
 
+<img width="40%" class="rounded float-start pe-4" src="/img/github.jpg">
+
+
 # Behind the screens
 
 Throughout ICS 314, we spent our focus on developing web application. In the course we learned how to use multiple tools like TypeScript, React, and Bootstrap. While these are very useful tools for building websites, we were also learning something greater as we progressed.
@@ -31,9 +34,15 @@ This would definitely be useful for projects outside of just building websites. 
 
 Another important concept ICS 314 emphasized was agile project management. What does it mean to be agile? Well as the name suggests it means a team has to react quickly to changes. The main way the do this is by breaking up a large project into smaller tasks. Doing so allows them to track and review progess and adjust accordingly. 
 
-In ICS 314 we practiced a style of agile project managment called **Issue Driven Project Management**. 
+In ICS 314 we practiced a style of agile project managment called **Issue Driven Project Management**. This involved using Github to create three project milestones and then within each milestone, issues detailing smaller specific tasks to be completed. This is a very important skill as it provides a clear path for your team to take. Writing down descriptions of a problem lets you work through requirements and constraints before actually coding and forgetting what you needed to do.
 
+Aside from learning how divide tasks between team members. I believe the most important thing is working closely with your team and communicating efficiently. As there are now many smaller tasks, the team must review progress and update the upcoming project milestone. 
 
+## Last commit
+
+After reflecting on the ICS 314 course as a whole I believe I have learned some truly valuable skills. That being organization and communication, as I believe AI will continue to dominate the computer science space.
+
+And I suppose the biggest skill, reflecting on everything you do. The how and why behind the work you produce, the tools you use, and the decisions you make. Ask yourself what am I doing that can be applied to other aspects of my life.
 
 #### AI Acknowledgment 
 
