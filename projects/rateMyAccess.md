@@ -14,21 +14,51 @@ labels:
 summary: "A website for students to find, rate, and learn about accessibility features on UH Mānoa Campus"
 ---
 
-<img style="height: 350px; width: auto;" src="../img/homeView.png"> <img style="height: 350px; width: auto;" src="../img/RMA_landing.png">
+<img width="50%" class="rounded float-start pe-4" src="/img/RMA_landing.png">
 
-# Description
+# Our vision
 
+In our ICS 314 course, we were assigned to develop a fully functional website as teams. In all honesty, I wasn't too confident my team was gonna be able to produce a good quality website. We barely knew each other and we had to think of an idea during the short class period we had. However, we began quickly bouncing ideas back and forth.
 
-## How it works
-To create the design for this mobile app, I used XCode, Apple's official IDE for building and testing applications. During the process, I learned how to use Swift and SwiftUI. Swift being the programming language Apple created for designing macOS applications. 
+Originally, we planned to create a website dedicated to finding and reviewing different staircases around campus. What's the point of that? Stairs? That's right there's nothing special about them. So we quickly changed our idea to elevators. Elevators are definitely more popular, they're way faster, have nice AC, and even cool buttons for you to press. But that's not all they all, they are also crucial to the daily life of individuals with physical or mobility disabilities. Which finally brings us to our website, **Rate My Accessibility**.
 
-## My role
-The creation of this mobile app interface, was done entirely by me with some advice from a mentor. To create the layout of the mobile app, I looked at similar applications and researched the impact visuals have on learning.
+Rate My Accessibility is a website designed to help students find, rate, and learn about accessibility features on UH Mānoa's Campus. Currently this includes elevators, ramps, and accessible parking stalls.
+
+## What did I do?
+
+For our website we wanted to create a sense of community between students. To achieve this our website implements a feature that let students review specific elevators, ramps, and parking stalls. Creating this form to add reviews was my first responsibility.
+
+<img width="50%" class="rounded float-start pe-4" src="/img/RMA_landing.png"><img width="50%" class="rounded float-end pe-4" src="/img/RMA_landing.png">
+
+<img width="50%" class="rounded float-start pe-4" src="/img/RMA_landing.png"><img width="50%" class="rounded float-end pe-4" src="/img/RMA_landing.png">
+
+The form has 3 different views, 1 for when the student is not signed in, 2 the actual form to write a review, and 3 when a user has already written a review. 
+
+We also wanted students to be able to easily find different accessibilty features. For this goal our website features a map page. And creating this map was my second responsibility.
+
+<img width="50%" class="rounded float-start pe-4" src="/img/map-1.png"><img width="25%" class="rounded pe-4" src="/img/sidebar-1.png"><img width="25%" class="rounded pe-4" src="/img/sidebar-2.png">
+
+For our map I created icons for each accessibility feature and a sidebar. The sidebar has also has 3 different views, 1 to help you filter and search for features, 2 when you click on a feature icon, and 3 to look at the reviews for that feature.
+
+**Check out my team members!** <a href="https://nathankleung.github.io/" target="_blank"><strong>Nathan Leung</strong></a> ● <a href="https://ian-kubo.github.io/" target="_blank"><strong>Ian Kubo</strong></a> ● <a href="https://maximovicente.github.io/" target="_blank"><strong>Maximo Vicente</strong></a> ● <a href="https://donovanrandomlettersinsteadofnumbers.github.io/DonovanTapper.github.io/" target="_blank"><strong>Donovan Tapper</strong></a>
+
+## What did I learn
+
+Getting straight to it, putting aside implementing the add review form or creating the map. The number 1 take away from this final project and creating this website was how to work in a team. It taught me that communication has gotta be the most important skill to have. Expressing your ideas clearly while also listening to others, is the foundation on which a successfull project is laid.
+
+Before we even began coding, we learned to divide the project into milestones, and then even further into smaller more manageable tasks/issues. By carefully creating these tasks, we were able to provide a clear plan for the future, as well as review changes and adjust when needed. 
+
+Managing conflicts between our different code was also very valuable learning experience. It taught me to work through problems as a team and understand the changes each person made. Teamwork isn't just splitting up the work and doing your own thing, but also being mindful and seeing the bigger picture.
+
+Focusing more on the tecnical aspects. Working with github has also taught me more about creating branches, merging them, and comparing the changes between them. Creating the add review form has taught me different ways to collect input from a user. And implementing the map has allowed me to get used to working with unfamiliar technologies.
 
 ### Links
 
-Please click these links to learn more about the project
+Please click these links to learn more about our project
 
-<a href="https://github.com/Rate-My-Accessibility" target="_blank"><strong>Organization Page<strong></a>
+<a href="https://github.com/Rate-My-Accessibility" target="_blank"><strong>Organization Page</strong></a>
+<a href="https://rate-my-accessibility.github.io/" target="_blank"><strong>Project Page</strong></a>
+<a href="https://rate-my-accessibility-application.vercel.app/" target="_blank"><strong>Our Website</strong></a>
 
-**Project Page** 
+
+
