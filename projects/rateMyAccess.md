@@ -14,7 +14,7 @@ labels:
 summary: "A website for students to find, rate, and learn about accessibility features on UH Mānoa Campus"
 ---
 
-<img width="50%" class="rounded d-block mb-4" src="/img/RMA_landing.png">
+<img width="75%" class="rounded d-block mb-4" src="/img/RMA_landing.png">
 
 # Our vision
 
