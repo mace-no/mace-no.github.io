@@ -2,14 +2,14 @@
 layout: project
 type: project
 image: img/math_symbols.png
-title: "Math App"
+title: "Math Review App"
 date: 2024
 published: true
 labels:
   - XCode
   - Swift
   - SwiftUI
-summary: "A basic concept for a math review app I made for my senior capstone project in Highschool"
+summary: "The basic layout and concept for a math review app, aimed to help younger students learn math in an engaging and gamified environment. Created for my High School senior capstone project"
 ---
 
 <img style="height: 350px; width: auto;" src="../img/homeView.png"> <img style="height: 350px; width: auto;" src="../img/flashCard.png">
