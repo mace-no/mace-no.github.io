@@ -30,13 +30,13 @@ For our website, we wanted to create a sense of community between students. To a
 
 <div><img width="50%" class="rounded pe-4" src="/img/add-review-1.png"><img width="50%" class="rounded" src="/img/add-review-4.png"></div>
 
-<div class="pt-4"><img width="50%" class="rounded pe-4" src="/img/add-review-3.png"><img width="50%" class="rounded" src="/img/add-review-2.png"></div>
+<div class="pt-4"><img width="50%" class="rounded pe-4" src="/img/add-review-2.png"><img width="50%" class="rounded" src="/img/add-review-3.png"></div>
 
 The form has 3 different views: 1 for when the student is not signed in, 2 for the actual form to write a review, and 3 for when a user has already written a review. 
 
 We also wanted students to be able to easily find different accessibility features. For this goal, our website features a map page. Creating this map was my second responsibility.
 
-<img width="50%" class="rounded" src="/img/map-1.png"><img height="145px;" class="rounded" src="/img/sidebar-1.png"><img height="145px" class="rounded" src="/img/sidebar-2.png">
+<div><img height="300px" class="rounded" src="/img/map-1.png"><img height="300px" class="rounded" src="/img/sidebar-1.png"><img height="300px" class="rounded" src="/img/sidebar-2.png"></div>
 
 For our map, I created icons for each accessibility feature and a sidebar. The sidebar also has 3 different views: 1 to help you filter and search for features, 2 when you click on a feature icon, and 3 to look at the reviews for that feature.
 
