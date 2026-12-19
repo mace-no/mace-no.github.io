@@ -4,7 +4,7 @@ type: project
 image: img/IMG_6480.jpg
 title: "Photographer Study"
 date: 2024
-published: true
+published: false
 labels:
   - Photography
   - Visual arts
