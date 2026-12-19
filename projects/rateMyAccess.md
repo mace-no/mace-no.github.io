@@ -28,11 +28,9 @@ Rate My Accessibility is a website designed to help students find, rate, and lea
 
 For our website, we wanted to create a sense of community between students. To achieve this, our website implements a feature that lets students review specific elevators, ramps, and parking stalls. Creating this form to add reviews was my first responsibility.
 
-<img width="50%" class="rounded pe-4" src="/img/add-review-1.png"><img width="50%" class="rounded pe-4" src="/img/add-review-2.png">
+<div><img width="50%" class="rounded pe-4" src="/img/add-review-1.png"><img width="50%" class="rounded" src="/img/add-review-4.png"></div>
 
-<img width="50%" class="rounded pt-4 pe-4" src="/img/add-review-3.png"><img width="50%" class="rounded pt-4 pe-4" src="/img/add-review-4.png">
-
-<div></div>
+<div class="pt-4"><img width="50%" class="rounded pe-4" src="/img/add-review-3.png"><img width="50%" class="rounded" src="/img/add-review-2.png"></div>
 
 The form has 3 different views: 1 for when the student is not signed in, 2 for the actual form to write a review, and 3 for when a user has already written a review. 
 
