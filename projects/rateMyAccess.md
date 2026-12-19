@@ -24,3 +24,10 @@ To create the design for this mobile app, I used XCode, Apple's official IDE for
 
 ## My role
 The creation of this mobile app interface, was done entirely by me with some advice from a mentor. To create the layout of the mobile app, I looked at similar applications and researched the impact visuals have on learning.
+
+### Links
+
+Please click these links to learn more about the project
+<a href="https://github.com/Rate-My-Accessibility" target="_blank"><strong>Organization Page<strong></a>
+
+**Project Page** 
