@@ -28,15 +28,17 @@ Rate My Accessibility is a website designed to help students find, rate, and lea
 
 For our website, we wanted to create a sense of community between students. To achieve this, our website implements a feature that lets students review specific elevators, ramps, and parking stalls. Creating this form to add reviews was my first responsibility.
 
-<img width="50%" class="rounded float-start pe-4" src="/img/add-review-1.png"><img width="50%" class="rounded float-end pe-4" src="/img/add-review-2.png">
+<img width="50%" class="rounded pe-4" src="/img/add-review-1.png"><img width="50%" class="rounded pe-4" src="/img/add-review-2.png">
 
-<img width="50%" class="rounded float-start pe-4" src="/img/add-review-3.png"><img width="50%" class="rounded float-end pe-4" src="/img/add-review-4.png">
+<img width="50%" class="rounded pt-4 pe-4" src="/img/add-review-3.png"><img width="50%" class="rounded pt-4 pe-4" src="/img/add-review-4.png">
+
+<div></div>
 
 The form has 3 different views: 1 for when the student is not signed in, 2 for the actual form to write a review, and 3 for when a user has already written a review. 
 
 We also wanted students to be able to easily find different accessibility features. For this goal, our website features a map page. Creating this map was my second responsibility.
 
-<img width="50%" class="rounded" src="/img/map-1.png"><img height=145px; class="rounded" src="/img/sidebar-1.png"><img height="145px" class="rounded" src="/img/sidebar-2.png">
+<img width="50%" class="rounded" src="/img/map-1.png"><img height="145px;" class="rounded" src="/img/sidebar-1.png"><img height="145px" class="rounded" src="/img/sidebar-2.png">
 
 For our map, I created icons for each accessibility feature and a sidebar. The sidebar also has 3 different views: 1 to help you filter and search for features, 2 when you click on a feature icon, and 3 to look at the reviews for that feature.
 
