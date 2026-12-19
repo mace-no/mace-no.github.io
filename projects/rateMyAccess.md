@@ -57,7 +57,9 @@ Focusing more on the technical aspects. Working with GitHub has also taught me m
 Please click these links to learn more about our project
 
 <a href="https://github.com/Rate-My-Accessibility" target="_blank"><strong>Organization Page</strong></a>
+<div></div>
 <a href="https://rate-my-accessibility.github.io/" target="_blank"><strong>Project Page</strong></a>
+<div></div>
 <a href="https://rate-my-accessibility-application.vercel.app/" target="_blank"><strong>Our Website</strong></a>
 
 
