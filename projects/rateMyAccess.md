@@ -28,6 +28,7 @@ The creation of this mobile app interface, was done entirely by me with some adv
 ### Links
 
 Please click these links to learn more about the project
+
 <a href="https://github.com/Rate-My-Accessibility" target="_blank"><strong>Organization Page<strong></a>
 
 **Project Page** 
