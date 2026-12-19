@@ -36,7 +36,7 @@ The form has 3 different views: 1 for when the student is not signed in, 2 for t
 
 We also wanted students to be able to easily find different accessibility features. For this goal, our website features a map page. Creating this map was my second responsibility.
 
-<div><img height="300px" class="rounded pe-4" src="/img/map-1.png"><img height="300px" class="rounded pe-4" src="/img/sidebar-1.png"><img height="300px" class="rounded" src="/img/sidebar-2.png"></div>
+<div><img height="600px" class="rounded pe-4" src="/img/map-1.png"><img height="600px" class="rounded pe-4" src="/img/sidebar-1.png"><img height="600px" class="rounded" src="/img/sidebar-2.png"></div>
 
 For our map, I created icons for each accessibility feature and a sidebar. The sidebar also has 3 different views: 1 to help you filter and search for features, 2 when you click on a feature icon, and 3 to look at the reviews for that feature.
 
